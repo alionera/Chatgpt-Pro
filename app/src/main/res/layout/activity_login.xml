@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/login_gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Top Animation/Logo -->
+        <ImageView
+            android:id="@+id/login_logo"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/logo1" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+        <!-- Login Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/raiyan_card_bg"
+            android:backgroundTint="#CC000A0A"
+            android:elevation="16dp"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <TextView
+                android:id="@+id/login_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="Q1lCRVIgWCBMT0FERVI="
+                xmlns:tools="http://schemas.android.com/tools"
+                tools:text="CYBER X LOADER"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:letterSpacing="0.02"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="6dp"
+                android:text="Verify your license to continue"
+                android:textColor="#64748B"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="28dp"
+                android:background="#1AFFFFFF" />
+
+            <!-- Loading View -->
+            <LinearLayout
+                android:id="@+id/loading_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <ProgressBar
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:indeterminateTint="#00D1D1" />
+
+                <TextView
+                    android:id="@+id/loading_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="System Initializing..."
+                    android:textColor="#00D1D1"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Input and Login Area -->
+            <LinearLayout
+                android:id="@+id/login_area"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <!-- Outlined Input with Icons -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:background="@drawable/button_bg"
+                    android:backgroundTint="#111111"
+                    android:padding="2dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/button_bg"
+                        android:backgroundTint="#0A0A0A">
+
+                        <ImageView
+                            android:id="@+id/ic_lock_icon"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="18dp"
+                            android:src="@drawable/ic_lock_id_lock"
+                            app:tint="#00D1D1" />
+
+                        <EditText
+                            android:id="@+id/key_input"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_toLeftOf="@+id/btn_toggle_visible"
+                            android:layout_toRightOf="@+id/ic_lock_icon"
+                            android:background="@android:color/transparent"
+                            android:hint="License Key"
+                            android:paddingHorizontal="14dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#334155"
+                            android:textSize="15sp"
+                            android:imeOptions="actionDone"
+                            android:inputType="textPassword" />
+
+                        <LinearLayout
+                            android:id="@+id/btn_toggle_visible"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_toLeftOf="@+id/btn_paste"
+                            android:gravity="center"
+                            android:paddingHorizontal="10dp">
+
+                            <ImageView
+                                android:id="@+id/ic_visibility"
+                                android:layout_width="22dp"
+                                android:layout_height="22dp"
+                                android:src="@drawable/visibility_off_24px"
+                                app:tint="#64748B" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/btn_paste"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:padding="13dp"
+                            android:src="@drawable/pasteicon"
+                            app:tint="#00D1D1" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <Button
+                    android:id="@+id/btn_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginTop="28dp"
+                    android:background="@drawable/button_bg"
+                    android:backgroundTint="#00D1D1"
+                    android:text="VERIFY LICENSE"
+                    android:textAllCaps="true"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:letterSpacing="0.05"
+                    android:textStyle="bold"
+                    android:elevation="8dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/status_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:text=""
+                android:textColor="#EF4444"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
